@@ -1,0 +1,19 @@
+{
+  "name": "arogyasathi-ai",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "concurrently -n backend,frontend \"npm run dev -w backend\" \"npm run dev -w frontend\"",
+    "build": "npm run build --workspaces",
+    "start": "concurrently \"npm start -w backend\" \"npm start -w frontend\"",
+    "typecheck": "npm run typecheck --workspaces",
+    "seed": "npm run seed -w backend",
+    "test": "npm test -w backend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

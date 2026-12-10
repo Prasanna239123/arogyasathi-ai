@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter), var(--font-telugu), var(--font-devanagari), system-ui, sans-serif;
+}
+
+body {
+  font-family: var(--font-inter), var(--font-telugu), var(--font-devanagari), system-ui, -apple-system, sans-serif;
+}
+
+/* Subtle custom scrollbars for healthcare dashboard panels */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}

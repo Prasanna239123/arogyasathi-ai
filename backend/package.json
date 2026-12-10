@@ -1,0 +1,36 @@
+{
+  "name": "backend",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 4000",
+    "build": "next build",
+    "start": "next start -p 4000",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "seed": "tsx --env-file-if-exists=.env src/db/seed.ts",
+    "test": "tsx --env-file-if-exists=.env scripts/run-tests.ts",
+    "test:api": "tsx scripts/run-api-integration-tests.ts"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "drizzle-orm": "0.45.2",
+    "pg": "8.20.0",
+    "zod": "^4.6.7",
+    "pdf-parse": "^1.1.1",
+    "@types/pdf-parse": "^1.1.5",
+    "dotenv": "17.3.1",
+    "tsx": "^4.23.15"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "eslint": "9.39.4",
+    "eslint-config-next": "16.4.6",
+    "@types/node": "22.19.15",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@types/pg": "8.18.0",
+    "drizzle-kit": "0.31.10"
+  }
+}

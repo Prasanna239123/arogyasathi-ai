@@ -1,0 +1,17 @@
+{
+  "name": "ArogyaSathi AI — Frontline Health-Worker Companion",
+  "short_name": "ArogyaSathi AI",
+  "description": "When the Network Fails, Healthcare Support Doesn't. Offline-first multilingual AI companion for frontline health workers (Hackathon Synthetic Demo).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#064E3B",
+  "icons": [
+    {
+      "src": "/icons/arogyasathi-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
